@@ -2,6 +2,8 @@
 
 This is an example React application embedded inside a WordPress block.
 
+![Demo](demo.gif)
+
 Quick start:
 
 - Clone: `https://github.com/valeravilks/example-gutenberg-react-app-block`
